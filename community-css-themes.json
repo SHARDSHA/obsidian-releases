@@ -8070,5 +8070,12 @@
     "repo": "nikowren/obsidian-rainbow-theme",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
-  }
+  },
+  {
+ "name": "EpoXy",
+    "author": "Shardsha",
+    "repo": "SHARDSHA/EpoXy",
+    "screenshot": "screenshot.png",
+    "modes": ["light"]
+}  
 ]
